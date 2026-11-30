@@ -1,438 +1,176 @@
--- Fictional sample records migrated from expanded SQLite prototype.
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (1,'Ava','Patel','ava.patel@example.test','555-0101','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (2,'Marcus','Reed','marcus.reed@example.test','555-0102','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (3,'Elena','Garcia','elena.garcia@example.test','555-0103','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (4,'Noah','Kim','noah.kim@example.test','555-0104','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (5,'Priya','Shah','priya.shah@example.test','555-0105','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (6,'Ethan','Brooks','ethan.brooks@example.test','555-0106','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (7,'Jordan','Price','jordan.price@example.test','555-0107','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (8,'Mia','Chen','mia.chen@example.test','555-0108','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (9,'Taylor','Adams','bowler09@example.test','555-1009','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (10,'Morgan','Bennett','bowler10@example.test','555-1010','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (11,'Riley','Carter','bowler11@example.test','555-1011','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (12,'Cameron','Diaz','bowler12@example.test','555-1012','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (13,'Alex','Evans','bowler13@example.test','555-1013','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (14,'Sam','Foster','bowler14@example.test','555-1014','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (15,'Jamie','Grant','bowler15@example.test','555-1015','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (16,'Drew','Hayes','bowler16@example.test','555-1016','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (17,'Avery','Ibrahim','bowler17@example.test','555-1017','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (18,'Quinn','Jones','bowler18@example.test','555-1018','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (19,'Reese','Keller','bowler19@example.test','555-1019','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (20,'Skyler','Lopez','bowler20@example.test','555-1020','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (21,'Taylor','Adams','bowler21@example.test','555-1021','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (22,'Morgan','Bennett','bowler22@example.test','555-1022','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (23,'Riley','Carter','bowler23@example.test','555-1023','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (24,'Cameron','Diaz','bowler24@example.test','555-1024','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (25,'Alex','Evans','bowler25@example.test','555-1025','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (26,'Sam','Foster','bowler26@example.test','555-1026','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (27,'Jamie','Grant','bowler27@example.test','555-1027','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (28,'Drew','Hayes','bowler28@example.test','555-1028','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (29,'Avery','Ibrahim','bowler29@example.test','555-1029','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (30,'Quinn','Jones','bowler30@example.test','555-1030','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (31,'Reese','Keller','bowler31@example.test','555-1031','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (32,'Skyler','Lopez','bowler32@example.test','555-1032','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (33,'Taylor','Adams','bowler33@example.test','555-1033','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (34,'Morgan','Bennett','bowler34@example.test','555-1034','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (35,'Riley','Carter','bowler35@example.test','555-1035','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (36,'Cameron','Diaz','bowler36@example.test','555-1036','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (37,'Alex','Evans','bowler37@example.test','555-1037','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (38,'Sam','Foster','bowler38@example.test','555-1038','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (39,'Jamie','Grant','bowler39@example.test','555-1039','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (40,'Drew','Hayes','bowler40@example.test','555-1040','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (41,'Avery','Ibrahim','bowler41@example.test','555-1041','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (42,'Quinn','Jones','bowler42@example.test','555-1042','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (43,'Reese','Keller','bowler43@example.test','555-1043','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (44,'Skyler','Lopez','bowler44@example.test','555-1044','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (45,'Taylor','Adams','bowler45@example.test','555-1045','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (46,'Morgan','Bennett','bowler46@example.test','555-1046','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (47,'Riley','Carter','bowler47@example.test','555-1047','2026-10-23 13:15:50');
-INSERT INTO customers (customer_id,first_name,last_name,email,phone,created_at) VALUES (48,'Cameron','Diaz','bowler48@example.test','555-1048','2026-10-23 13:15:50');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (1,1,'1998-04-12','Right');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (2,2,'1989-09-03','Left');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (3,3,'2001-01-22','Right');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (4,4,'1995-06-15','Right');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (5,5,'1997-12-01','Left');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (6,6,'1992-03-28','Right');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (7,7,'1987-08-19','Right');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (8,8,'2000-11-07','Left');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (9,9,'1989-10-10','Left');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (10,10,'1990-11-11','Right');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (11,11,'1991-12-12','Right');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (12,12,'1992-01-13','Left');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (13,13,'1993-02-14','Right');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (14,14,'1994-03-15','Right');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (15,15,'1995-04-16','Left');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (16,16,'1996-05-17','Right');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (17,17,'1997-06-18','Right');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (18,18,'1998-07-19','Left');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (19,19,'1999-08-20','Right');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (20,20,'2000-09-21','Right');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (21,21,'2001-10-22','Left');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (22,22,'2002-11-23','Right');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (23,23,'2003-12-24','Right');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (24,24,'2004-01-25','Left');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (25,25,'1980-02-26','Right');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (26,26,'1981-03-27','Right');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (27,27,'1982-04-01','Left');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (28,28,'1983-05-02','Right');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (29,29,'1984-06-03','Right');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (30,30,'1985-07-04','Left');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (31,31,'1986-08-05','Right');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (32,32,'1987-09-06','Right');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (33,33,'1988-10-07','Left');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (34,34,'1989-11-08','Right');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (35,35,'1990-12-09','Right');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (36,36,'1991-01-10','Left');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (37,37,'1992-02-11','Right');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (38,38,'1993-03-12','Right');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (39,39,'1994-04-13','Left');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (40,40,'1995-05-14','Right');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (41,41,'1996-06-15','Right');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (42,42,'1997-07-16','Left');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (43,43,'1998-08-17','Right');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (44,44,'1999-09-18','Right');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (45,45,'2000-10-19','Left');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (46,46,'2001-11-20','Right');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (47,47,'2002-12-21','Right');
-INSERT INTO bowlers (bowler_id,customer_id,birth_date,handedness) VALUES (48,48,'2003-01-22','Left');
-INSERT INTO lanes (lane_id,lane_number,status) VALUES (1,1,'Available');
-INSERT INTO lanes (lane_id,lane_number,status) VALUES (2,2,'Available');
-INSERT INTO lanes (lane_id,lane_number,status) VALUES (3,3,'Maintenance');
-INSERT INTO lanes (lane_id,lane_number,status) VALUES (4,4,'Available');
-INSERT INTO reservations (reservation_id,customer_id,lane_id,starts_at,ends_at,party_size,status) VALUES (1,1,1,'2026-11-02 18:00','2026-11-02 20:00',4,'Booked');
-INSERT INTO reservations (reservation_id,customer_id,lane_id,starts_at,ends_at,party_size,status) VALUES (2,3,2,'2026-11-03 19:00','2026-11-03 21:00',3,'Booked');
-INSERT INTO reservations (reservation_id,customer_id,lane_id,starts_at,ends_at,party_size,status) VALUES (3,6,4,'2026-10-20 17:00','2026-10-20 19:00',5,'Completed');
-INSERT INTO reservations (reservation_id,customer_id,lane_id,starts_at,ends_at,party_size,status) VALUES (4,8,1,'2026-10-24 14:00','2026-10-24 16:00',2,'Booked');
-INSERT INTO reservations (reservation_id,customer_id,lane_id,starts_at,ends_at,party_size,status) VALUES (5,36,2,'2026-11-06 15:00','2026-11-06 17:00',6,'Booked');
-INSERT INTO reservations (reservation_id,customer_id,lane_id,starts_at,ends_at,party_size,status) VALUES (6,43,3,'2026-11-07 16:00','2026-11-07 18:00',7,'Checked-in');
-INSERT INTO reservations (reservation_id,customer_id,lane_id,starts_at,ends_at,party_size,status) VALUES (7,2,4,'2026-11-08 17:00','2026-11-08 19:00',8,'Booked');
-INSERT INTO reservations (reservation_id,customer_id,lane_id,starts_at,ends_at,party_size,status) VALUES (8,9,1,'2026-11-09 18:00','2026-11-09 20:00',1,'Booked');
-INSERT INTO reservations (reservation_id,customer_id,lane_id,starts_at,ends_at,party_size,status) VALUES (9,16,2,'2026-11-10 19:00','2026-11-10 21:00',2,'Booked');
-INSERT INTO reservations (reservation_id,customer_id,lane_id,starts_at,ends_at,party_size,status) VALUES (10,23,3,'2026-11-11 10:00','2026-11-11 12:00',3,'Booked');
-INSERT INTO reservations (reservation_id,customer_id,lane_id,starts_at,ends_at,party_size,status) VALUES (11,30,4,'2026-11-12 11:00','2026-11-12 13:00',4,'Booked');
-INSERT INTO reservations (reservation_id,customer_id,lane_id,starts_at,ends_at,party_size,status) VALUES (12,37,1,'2026-11-13 12:00','2026-11-13 14:00',5,'Checked-in');
-INSERT INTO reservations (reservation_id,customer_id,lane_id,starts_at,ends_at,party_size,status) VALUES (13,44,2,'2026-11-14 13:00','2026-11-14 15:00',6,'Booked');
-INSERT INTO reservations (reservation_id,customer_id,lane_id,starts_at,ends_at,party_size,status) VALUES (14,3,3,'2026-11-15 14:00','2026-11-15 16:00',7,'Booked');
-INSERT INTO reservations (reservation_id,customer_id,lane_id,starts_at,ends_at,party_size,status) VALUES (15,10,4,'2026-11-16 15:00','2026-11-16 17:00',8,'Booked');
-INSERT INTO reservations (reservation_id,customer_id,lane_id,starts_at,ends_at,party_size,status) VALUES (16,17,1,'2026-11-17 16:00','2026-11-17 18:00',1,'Booked');
-INSERT INTO reservations (reservation_id,customer_id,lane_id,starts_at,ends_at,party_size,status) VALUES (17,24,2,'2026-11-18 17:00','2026-11-18 19:00',2,'Booked');
-INSERT INTO reservations (reservation_id,customer_id,lane_id,starts_at,ends_at,party_size,status) VALUES (18,31,3,'2026-11-19 18:00','2026-11-19 20:00',3,'Checked-in');
-INSERT INTO reservations (reservation_id,customer_id,lane_id,starts_at,ends_at,party_size,status) VALUES (19,38,4,'2026-11-20 19:00','2026-11-20 21:00',4,'Booked');
-INSERT INTO reservations (reservation_id,customer_id,lane_id,starts_at,ends_at,party_size,status) VALUES (20,45,1,'2026-11-21 10:00','2026-11-21 12:00',5,'Booked');
-INSERT INTO reservations (reservation_id,customer_id,lane_id,starts_at,ends_at,party_size,status) VALUES (21,4,2,'2026-11-22 11:00','2026-11-22 13:00',6,'Booked');
-INSERT INTO reservations (reservation_id,customer_id,lane_id,starts_at,ends_at,party_size,status) VALUES (22,11,3,'2026-11-23 12:00','2026-11-23 14:00',7,'Booked');
-INSERT INTO reservations (reservation_id,customer_id,lane_id,starts_at,ends_at,party_size,status) VALUES (23,18,4,'2026-11-24 13:00','2026-11-24 15:00',8,'Booked');
-INSERT INTO reservations (reservation_id,customer_id,lane_id,starts_at,ends_at,party_size,status) VALUES (24,25,1,'2026-11-25 14:00','2026-11-25 16:00',1,'Checked-in');
-INSERT INTO leagues (league_id,league_name,format,nights_per_week) VALUES (1,'Tuesday Rollers','Ten-pin',1);
-INSERT INTO leagues (league_id,league_name,format,nights_per_week) VALUES (2,'Friday Night Mixed','Ten-pin',1);
-INSERT INTO seasons (season_id,league_id,season_name,start_date,end_date) VALUES (1,1,'Fall 2026','2026-09-01','2026-12-15');
-INSERT INTO seasons (season_id,league_id,season_name,start_date,end_date) VALUES (2,2,'Fall 2026','2026-09-04','2026-12-18');
-INSERT INTO teams (team_id,team_name,season_id) VALUES (1,'Split Happens',1);
-INSERT INTO teams (team_id,team_name,season_id) VALUES (2,'Pin Pals',1);
-INSERT INTO teams (team_id,team_name,season_id) VALUES (3,'Alley Cats',2);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (1,1,1,'2026-09-01',NULL);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (2,1,2,'2026-09-01',NULL);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (3,1,3,'2026-09-01',NULL);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (4,2,4,'2026-09-01',NULL);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (5,2,5,'2026-09-01',NULL);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (6,2,6,'2026-09-01',NULL);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (7,3,1,'2026-09-04',NULL);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (8,3,7,'2026-09-04',NULL);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (9,3,8,'2026-09-04',NULL);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (10,2,9,'2026-09-01',NULL);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (11,1,10,'2026-09-01',NULL);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (12,2,11,'2026-09-04',NULL);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (13,1,12,'2026-09-01',NULL);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (14,2,13,'2026-09-01',NULL);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (15,1,14,'2026-09-04','2026-10-01');
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (16,2,15,'2026-09-01',NULL);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (17,1,16,'2026-09-01',NULL);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (18,2,17,'2026-09-04',NULL);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (19,1,18,'2026-09-01',NULL);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (20,2,19,'2026-09-01',NULL);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (21,1,20,'2026-09-04',NULL);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (22,2,21,'2026-09-01',NULL);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (23,1,22,'2026-09-01',NULL);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (24,2,23,'2026-09-04',NULL);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (25,1,24,'2026-09-01',NULL);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (26,2,25,'2026-09-01',NULL);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (27,1,26,'2026-09-04',NULL);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (28,2,27,'2026-09-01','2026-10-01');
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (29,1,28,'2026-09-01',NULL);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (30,2,29,'2026-09-04',NULL);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (31,1,30,'2026-09-01',NULL);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (32,2,31,'2026-09-01',NULL);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (33,1,32,'2026-09-04',NULL);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (34,2,33,'2026-09-01',NULL);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (35,1,34,'2026-09-01',NULL);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (36,2,35,'2026-09-04',NULL);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (37,1,36,'2026-09-01',NULL);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (38,2,37,'2026-09-01',NULL);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (39,1,38,'2026-09-04',NULL);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (40,2,39,'2026-09-01','2026-10-01');
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (41,1,40,'2026-09-01',NULL);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (42,2,41,'2026-09-04',NULL);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (43,1,42,'2026-09-01',NULL);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (44,2,43,'2026-09-01',NULL);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (45,1,44,'2026-09-04',NULL);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (46,2,45,'2026-09-01',NULL);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (47,1,46,'2026-09-01',NULL);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (48,2,47,'2026-09-04',NULL);
-INSERT INTO team_memberships (membership_id,team_id,bowler_id,joined_on,left_on) VALUES (49,1,48,'2026-09-01',NULL);
-INSERT INTO games (game_id,season_id,played_at,lane_id,game_number) VALUES (1,1,'2026-09-08 18:30',1,1);
-INSERT INTO games (game_id,season_id,played_at,lane_id,game_number) VALUES (2,1,'2026-09-08 19:15',1,2);
-INSERT INTO games (game_id,season_id,played_at,lane_id,game_number) VALUES (3,2,'2026-09-11 18:30',2,1);
-INSERT INTO games (game_id,season_id,played_at,lane_id,game_number) VALUES (4,2,'2026-09-08 19:30',1,2);
-INSERT INTO games (game_id,season_id,played_at,lane_id,game_number) VALUES (5,1,'2026-09-09 20:30',2,3);
-INSERT INTO games (game_id,season_id,played_at,lane_id,game_number) VALUES (6,1,'2026-09-10 18:30',3,1);
-INSERT INTO games (game_id,season_id,played_at,lane_id,game_number) VALUES (7,1,'2026-09-11 19:30',4,2);
-INSERT INTO games (game_id,season_id,played_at,lane_id,game_number) VALUES (8,2,'2026-09-12 20:30',1,3);
-INSERT INTO games (game_id,season_id,played_at,lane_id,game_number) VALUES (9,1,'2026-09-13 18:30',2,1);
-INSERT INTO games (game_id,season_id,played_at,lane_id,game_number) VALUES (10,1,'2026-09-14 19:30',3,2);
-INSERT INTO games (game_id,season_id,played_at,lane_id,game_number) VALUES (11,1,'2026-09-15 20:30',4,3);
-INSERT INTO games (game_id,season_id,played_at,lane_id,game_number) VALUES (12,2,'2026-09-16 18:30',1,1);
-INSERT INTO games (game_id,season_id,played_at,lane_id,game_number) VALUES (13,1,'2026-09-17 19:30',2,2);
-INSERT INTO games (game_id,season_id,played_at,lane_id,game_number) VALUES (14,1,'2026-09-18 20:30',3,3);
-INSERT INTO games (game_id,season_id,played_at,lane_id,game_number) VALUES (15,1,'2026-09-19 18:30',4,1);
-INSERT INTO games (game_id,season_id,played_at,lane_id,game_number) VALUES (16,2,'2026-09-20 19:30',1,2);
-INSERT INTO games (game_id,season_id,played_at,lane_id,game_number) VALUES (17,1,'2026-09-21 20:30',2,3);
-INSERT INTO games (game_id,season_id,played_at,lane_id,game_number) VALUES (18,1,'2026-09-22 18:30',3,1);
-INSERT INTO games (game_id,season_id,played_at,lane_id,game_number) VALUES (19,1,'2026-09-23 19:30',4,2);
-INSERT INTO games (game_id,season_id,played_at,lane_id,game_number) VALUES (20,2,'2026-09-04 20:30',1,3);
-INSERT INTO games (game_id,season_id,played_at,lane_id,game_number) VALUES (21,1,'2026-09-05 18:30',2,1);
-INSERT INTO games (game_id,season_id,played_at,lane_id,game_number) VALUES (22,1,'2026-09-06 19:30',3,2);
-INSERT INTO games (game_id,season_id,played_at,lane_id,game_number) VALUES (23,1,'2026-09-07 20:30',4,3);
-INSERT INTO games (game_id,season_id,played_at,lane_id,game_number) VALUES (24,2,'2026-09-08 18:30',1,1);
-INSERT INTO games (game_id,season_id,played_at,lane_id,game_number) VALUES (25,1,'2026-09-09 19:30',2,2);
-INSERT INTO games (game_id,season_id,played_at,lane_id,game_number) VALUES (26,1,'2026-09-10 20:30',3,3);
-INSERT INTO games (game_id,season_id,played_at,lane_id,game_number) VALUES (27,1,'2026-09-11 18:30',4,1);
-INSERT INTO games (game_id,season_id,played_at,lane_id,game_number) VALUES (28,2,'2026-09-12 19:30',1,2);
-INSERT INTO games (game_id,season_id,played_at,lane_id,game_number) VALUES (29,1,'2026-09-13 20:30',2,3);
-INSERT INTO games (game_id,season_id,played_at,lane_id,game_number) VALUES (30,1,'2026-09-14 18:30',3,1);
-INSERT INTO games (game_id,season_id,played_at,lane_id,game_number) VALUES (31,1,'2026-09-15 19:30',4,2);
-INSERT INTO games (game_id,season_id,played_at,lane_id,game_number) VALUES (32,2,'2026-09-16 20:30',1,3);
-INSERT INTO games (game_id,season_id,played_at,lane_id,game_number) VALUES (33,1,'2026-09-17 18:30',2,1);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (1,1,1,186);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (1,2,1,204);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (1,3,1,172);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (1,4,2,198);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (1,5,2,215);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (1,6,2,161);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (2,1,1,193);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (2,2,1,188);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (2,3,1,181);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (2,4,2,210);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (2,5,2,201);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (2,6,2,175);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (3,1,3,205);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (3,7,3,177);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (3,8,3,191);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (4,1,3,188);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (4,7,3,217);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (4,8,3,246);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (5,19,2,205);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (5,21,2,234);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (5,23,2,263);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (5,25,2,131);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (5,27,2,160);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (6,22,1,222);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (6,24,1,251);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (6,26,1,280);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (6,28,1,148);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (6,30,1,177);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (7,23,2,239);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (7,25,2,268);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (7,27,2,136);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (7,29,2,165);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (7,31,2,194);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (8,1,3,256);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (8,7,3,124);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (8,8,3,153);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (9,27,2,273);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (9,29,2,141);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (9,31,2,170);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (9,33,2,199);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (9,35,2,228);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (10,30,1,129);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (10,32,1,158);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (10,34,1,187);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (10,36,1,216);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (10,38,1,245);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (11,31,2,146);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (11,33,2,175);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (11,35,2,204);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (11,37,2,233);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (11,39,2,262);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (12,1,3,163);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (12,7,3,192);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (12,8,3,221);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (13,35,2,180);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (13,37,2,209);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (13,39,2,238);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (13,41,2,267);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (13,43,2,135);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (14,38,1,197);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (14,40,1,226);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (14,42,1,255);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (14,44,1,123);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (14,46,1,152);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (15,39,2,214);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (15,41,2,243);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (15,43,2,272);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (15,45,2,140);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (15,47,2,169);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (16,1,3,231);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (16,7,3,260);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (16,8,3,128);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (17,43,2,248);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (17,45,2,277);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (17,47,2,145);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (17,9,2,174);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (17,11,2,203);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (18,46,1,265);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (18,48,1,133);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (18,10,1,162);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (18,12,1,191);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (18,14,1,220);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (19,47,2,121);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (19,9,2,150);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (19,11,2,179);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (19,13,2,208);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (19,15,2,237);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (20,1,3,138);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (20,7,3,167);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (20,8,3,196);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (21,11,2,155);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (21,13,2,184);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (21,15,2,213);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (21,17,2,242);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (21,19,2,271);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (22,14,1,172);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (22,16,1,201);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (22,18,1,230);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (22,20,1,259);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (22,22,1,127);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (23,15,2,189);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (23,17,2,218);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (23,19,2,247);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (23,21,2,276);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (23,23,2,144);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (24,1,3,206);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (24,7,3,235);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (24,8,3,264);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (25,19,2,223);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (25,21,2,252);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (25,23,2,120);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (25,25,2,149);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (25,27,2,178);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (26,22,1,240);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (26,24,1,269);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (26,26,1,137);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (26,28,1,166);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (26,30,1,195);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (27,23,2,257);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (27,25,2,125);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (27,27,2,154);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (27,29,2,183);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (27,31,2,212);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (28,1,3,274);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (28,7,3,142);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (28,8,3,171);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (29,27,2,130);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (29,29,2,159);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (29,31,2,188);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (29,33,2,217);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (29,35,2,246);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (30,30,1,147);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (30,32,1,176);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (30,34,1,205);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (30,36,1,234);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (30,38,1,263);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (31,31,2,164);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (31,33,2,193);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (31,35,2,222);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (31,37,2,251);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (31,39,2,280);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (32,1,3,181);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (32,7,3,210);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (32,8,3,239);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (33,35,2,198);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (33,37,2,227);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (33,39,2,256);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (33,41,2,124);
-INSERT INTO game_scores (game_id,bowler_id,team_id,score) VALUES (33,43,2,153);
-INSERT INTO tournaments (tournament_id,tournament_name,held_on) VALUES (1,'Autumn Singles Classic','2026-10-10');
-INSERT INTO tournaments (tournament_id,tournament_name,held_on) VALUES (2,'Winter Team Challenge','2026-12-05');
-INSERT INTO tournaments (tournament_id,tournament_name,held_on) VALUES (3,'New Year Scratch Open','2027-01-09');
-INSERT INTO tournament_entries (tournament_id,bowler_id,final_score,placement) VALUES (1,1,221,2);
-INSERT INTO tournament_entries (tournament_id,bowler_id,final_score,placement) VALUES (1,5,238,1);
-INSERT INTO tournament_entries (tournament_id,bowler_id,final_score,placement) VALUES (1,7,199,3);
-INSERT INTO tournament_entries (tournament_id,bowler_id,final_score,placement) VALUES (3,1,153,2);
-INSERT INTO tournament_entries (tournament_id,bowler_id,final_score,placement) VALUES (2,2,176,3);
-INSERT INTO tournament_entries (tournament_id,bowler_id,final_score,placement) VALUES (3,3,199,4);
-INSERT INTO tournament_entries (tournament_id,bowler_id,final_score,placement) VALUES (2,4,222,5);
-INSERT INTO tournament_entries (tournament_id,bowler_id,final_score,placement) VALUES (3,5,245,6);
-INSERT INTO tournament_entries (tournament_id,bowler_id,final_score,placement) VALUES (2,6,268,7);
-INSERT INTO tournament_entries (tournament_id,bowler_id,final_score,placement) VALUES (3,7,291,8);
-INSERT INTO tournament_entries (tournament_id,bowler_id,final_score,placement) VALUES (2,8,143,9);
-INSERT INTO tournament_entries (tournament_id,bowler_id,final_score,placement) VALUES (3,9,166,10);
-INSERT INTO tournament_entries (tournament_id,bowler_id,final_score,placement) VALUES (2,10,189,11);
-INSERT INTO tournament_entries (tournament_id,bowler_id,final_score,placement) VALUES (3,11,212,12);
-INSERT INTO tournament_entries (tournament_id,bowler_id,final_score,placement) VALUES (2,12,235,1);
-INSERT INTO tournament_entries (tournament_id,bowler_id,final_score,placement) VALUES (3,13,258,2);
-INSERT INTO tournament_entries (tournament_id,bowler_id,final_score,placement) VALUES (2,14,281,3);
-INSERT INTO tournament_entries (tournament_id,bowler_id,final_score,placement) VALUES (3,15,133,4);
-INSERT INTO tournament_entries (tournament_id,bowler_id,final_score,placement) VALUES (2,16,156,5);
-INSERT INTO tournament_entries (tournament_id,bowler_id,final_score,placement) VALUES (3,17,179,6);
-INSERT INTO tournament_entries (tournament_id,bowler_id,final_score,placement) VALUES (2,18,202,7);
-INSERT INTO tournament_entries (tournament_id,bowler_id,final_score,placement) VALUES (3,19,225,8);
-INSERT INTO tournament_entries (tournament_id,bowler_id,final_score,placement) VALUES (2,20,248,9);
-INSERT INTO tournament_entries (tournament_id,bowler_id,final_score,placement) VALUES (3,21,271,10);
-INSERT INTO tournament_entries (tournament_id,bowler_id,final_score,placement) VALUES (2,22,294,11);
-INSERT INTO tournament_entries (tournament_id,bowler_id,final_score,placement) VALUES (3,23,146,12);
-INSERT INTO tournament_entries (tournament_id,bowler_id,final_score,placement) VALUES (2,24,169,1);
-INSERT INTO equipment (equipment_id,equipment_name,category,quantity,condition) VALUES (1,'House ball set','Bowling ball',24,'Good');
-INSERT INTO equipment (equipment_id,equipment_name,category,quantity,condition) VALUES (2,'Rental shoes','Footwear',36,'Good');
-INSERT INTO equipment (equipment_id,equipment_name,category,quantity,condition) VALUES (3,'Lane oil machine','Maintenance',1,'Fair');
-INSERT INTO equipment (equipment_id,equipment_name,category,quantity,condition) VALUES (4,'Wrist support','Accessory',0,'Retired');
-INSERT INTO equipment (equipment_id,equipment_name,category,quantity,condition) VALUES (5,'Inventory item 05','Accessory',7,'Good');
-INSERT INTO equipment (equipment_id,equipment_name,category,quantity,condition) VALUES (6,'Inventory item 06','Footwear',8,'Good');
-INSERT INTO equipment (equipment_id,equipment_name,category,quantity,condition) VALUES (7,'Inventory item 07','Bowling ball',9,'Fair');
-INSERT INTO equipment (equipment_id,equipment_name,category,quantity,condition) VALUES (8,'Inventory item 08','Accessory',10,'Good');
-INSERT INTO equipment (equipment_id,equipment_name,category,quantity,condition) VALUES (9,'Inventory item 09','Footwear',11,'Good');
-INSERT INTO equipment (equipment_id,equipment_name,category,quantity,condition) VALUES (10,'Inventory item 10','Bowling ball',12,'Good');
-INSERT INTO equipment (equipment_id,equipment_name,category,quantity,condition) VALUES (11,'Inventory item 11','Accessory',13,'Repair');
-INSERT INTO equipment (equipment_id,equipment_name,category,quantity,condition) VALUES (12,'Inventory item 12','Footwear',14,'Good');
-INSERT INTO equipment (equipment_id,equipment_name,category,quantity,condition) VALUES (13,'Inventory item 13','Bowling ball',15,'Good');
-INSERT INTO equipment (equipment_id,equipment_name,category,quantity,condition) VALUES (14,'Inventory item 14','Accessory',16,'Fair');
-INSERT INTO equipment (equipment_id,equipment_name,category,quantity,condition) VALUES (15,'Inventory item 15','Footwear',17,'Good');
-INSERT INTO equipment (equipment_id,equipment_name,category,quantity,condition) VALUES (16,'Inventory item 16','Bowling ball',18,'Good');
-INSERT INTO equipment (equipment_id,equipment_name,category,quantity,condition) VALUES (17,'Inventory item 17','Accessory',19,'Good');
-INSERT INTO equipment (equipment_id,equipment_name,category,quantity,condition) VALUES (18,'Inventory item 18','Footwear',20,'Good');
-INSERT INTO equipment (equipment_id,equipment_name,category,quantity,condition) VALUES (19,'Inventory item 19','Bowling ball',21,'Good');
-INSERT INTO equipment (equipment_id,equipment_name,category,quantity,condition) VALUES (20,'Inventory item 20','Accessory',2,'Good');
-INSERT INTO equipment (equipment_id,equipment_name,category,quantity,condition) VALUES (21,'Inventory item 21','Footwear',3,'Fair');
-INSERT INTO equipment (equipment_id,equipment_name,category,quantity,condition) VALUES (22,'Inventory item 22','Bowling ball',4,'Repair');
-INSERT INTO equipment (equipment_id,equipment_name,category,quantity,condition) VALUES (23,'Inventory item 23','Accessory',5,'Good');
-INSERT INTO equipment (equipment_id,equipment_name,category,quantity,condition) VALUES (24,'Inventory item 24','Footwear',6,'Good');
-INSERT INTO equipment (equipment_id,equipment_name,category,quantity,condition) VALUES (25,'Inventory item 25','Bowling ball',7,'Good');
-INSERT INTO equipment (equipment_id,equipment_name,category,quantity,condition) VALUES (26,'Inventory item 26','Accessory',8,'Good');
-INSERT INTO equipment (equipment_id,equipment_name,category,quantity,condition) VALUES (27,'Inventory item 27','Footwear',9,'Good');
-INSERT INTO equipment (equipment_id,equipment_name,category,quantity,condition) VALUES (28,'Inventory item 28','Bowling ball',10,'Fair');
-INSERT INTO equipment (equipment_id,equipment_name,category,quantity,condition) VALUES (29,'Inventory item 29','Accessory',11,'Good');
-INSERT INTO equipment (equipment_id,equipment_name,category,quantity,condition) VALUES (30,'Inventory item 30','Footwear',12,'Good');
-INSERT INTO equipment (equipment_id,equipment_name,category,quantity,condition) VALUES (31,'Inventory item 31','Bowling ball',13,'Good');
-INSERT INTO equipment (equipment_id,equipment_name,category,quantity,condition) VALUES (32,'Inventory item 32','Accessory',14,'Good');
-INSERT INTO equipment (equipment_id,equipment_name,category,quantity,condition) VALUES (33,'Inventory item 33','Footwear',15,'Repair');
-INSERT INTO equipment (equipment_id,equipment_name,category,quantity,condition) VALUES (34,'Inventory item 34','Bowling ball',16,'Good');
-SELECT setval(pg_get_serial_sequence('customers','customer_id'), COALESCE((SELECT MAX(customer_id) FROM customers),1), true);
-SELECT setval(pg_get_serial_sequence('bowlers','bowler_id'), COALESCE((SELECT MAX(bowler_id) FROM bowlers),1), true);
-SELECT setval(pg_get_serial_sequence('lanes','lane_id'), COALESCE((SELECT MAX(lane_id) FROM lanes),1), true);
-SELECT setval(pg_get_serial_sequence('reservations','reservation_id'), COALESCE((SELECT MAX(reservation_id) FROM reservations),1), true);
-SELECT setval(pg_get_serial_sequence('leagues','league_id'), COALESCE((SELECT MAX(league_id) FROM leagues),1), true);
-SELECT setval(pg_get_serial_sequence('seasons','season_id'), COALESCE((SELECT MAX(season_id) FROM seasons),1), true);
-SELECT setval(pg_get_serial_sequence('teams','team_id'), COALESCE((SELECT MAX(team_id) FROM teams),1), true);
-SELECT setval(pg_get_serial_sequence('team_memberships','membership_id'), COALESCE((SELECT MAX(membership_id) FROM team_memberships),1), true);
-SELECT setval(pg_get_serial_sequence('games','game_id'), COALESCE((SELECT MAX(game_id) FROM games),1), true);
-SELECT setval(pg_get_serial_sequence('tournaments','tournament_id'), COALESCE((SELECT MAX(tournament_id) FROM tournaments),1), true);
-SELECT setval(pg_get_serial_sequence('equipment','equipment_id'), COALESCE((SELECT MAX(equipment_id) FROM equipment),1), true);
+-- One-time migration for an existing project database using the original schema.
+-- Back up your database first. This adds multi-lane booking groups, caps active
+-- rosters and team game scores at five, and combines generated inventory rows.
+BEGIN;
+
+DO $$
+BEGIN
+  IF EXISTS (SELECT 1 FROM information_schema.columns
+             WHERE table_schema=current_schema() AND table_name='reservations'
+               AND column_name='reservation_group_id') THEN
+    RAISE EXCEPTION 'Capacity migration already appears to be applied.';
+  END IF;
+END $$;
+
+ALTER TABLE leagues ADD COLUMN IF NOT EXISTS meeting_day text NOT NULL DEFAULT 'Tuesday'
+  CHECK (meeting_day IN ('Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'));
+
+SELECT setval(pg_get_serial_sequence('lanes','lane_id'),COALESCE((SELECT max(lane_id) FROM lanes),1),true);
+INSERT INTO lanes(lane_number,status)
+SELECT n,'Available' FROM generate_series(5,8) AS g(n)
+WHERE NOT EXISTS (SELECT 1 FROM lanes l WHERE l.lane_number=n);
+
+CREATE TABLE reservation_groups (
+  reservation_group_id integer GENERATED BY DEFAULT AS IDENTITY PRIMARY KEY,
+  customer_id integer NOT NULL REFERENCES customers(customer_id) ON DELETE RESTRICT,
+  total_party_size integer NOT NULL CHECK (total_party_size BETWEEN 1 AND 12),
+  status text NOT NULL DEFAULT 'Booked' CHECK (status IN ('Booked','Checked-in','Completed','Cancelled'))
+);
+
+ALTER TABLE reservations ADD COLUMN reservation_group_id integer;
+INSERT INTO reservation_groups(reservation_group_id,customer_id,total_party_size,status)
+SELECT reservation_id,customer_id,party_size,status FROM reservations;
+
+-- Advance the old reservation identity before adding second-lane rows.
+SELECT setval(pg_get_serial_sequence('reservations','reservation_id'),COALESCE((SELECT max(reservation_id) FROM reservations),1),true);
+
+-- Add a second, paired lane for every legacy booking with more than six guests.
+INSERT INTO reservations(reservation_group_id,customer_id,lane_id,starts_at,ends_at,party_size,status)
+SELECT r.reservation_id,r.customer_id,l2.lane_id,r.starts_at,r.ends_at,r.party_size-6,r.status
+FROM reservations r
+JOIN lanes l1 ON l1.lane_id=r.lane_id
+JOIN lanes l2 ON l2.lane_number=l1.lane_number+4
+WHERE r.party_size>6;
+
+UPDATE reservations SET reservation_group_id=reservation_id,party_size=LEAST(party_size,6) WHERE reservation_group_id IS NULL;
+ALTER TABLE reservations ALTER COLUMN reservation_group_id SET NOT NULL;
+ALTER TABLE reservations ADD CONSTRAINT reservations_group_fk
+  FOREIGN KEY(reservation_group_id) REFERENCES reservation_groups(reservation_group_id) ON DELETE CASCADE;
+ALTER TABLE reservations ADD CONSTRAINT reservations_group_lane_uq UNIQUE(reservation_group_id,lane_id);
+ALTER TABLE reservations DROP CONSTRAINT IF EXISTS reservations_party_size_check;
+ALTER TABLE reservations ADD CONSTRAINT reservations_lane_party_size_check CHECK (party_size BETWEEN 1 AND 6);
+CREATE INDEX idx_reservation_group ON reservations(reservation_group_id);
+SELECT setval(pg_get_serial_sequence('lanes','lane_id'),(SELECT max(lane_id) FROM lanes),true);
+SELECT setval(pg_get_serial_sequence('reservation_groups','reservation_group_id'),(SELECT max(reservation_group_id) FROM reservation_groups),true);
+SELECT setval(pg_get_serial_sequence('reservations','reservation_id'),(SELECT max(reservation_id) FROM reservations),true);
+
+UPDATE equipment SET equipment_name = CASE equipment_id
+ WHEN 5 THEN 'Youth bowling shoes, sizes 1-4' WHEN 6 THEN 'Bowling shoes, sizes 5-8' WHEN 7 THEN 'Bowling shoes, sizes 9-12' WHEN 8 THEN 'Bowling shoe covers'
+ WHEN 9 THEN 'Replacement bowling shoe laces' WHEN 10 THEN 'House bowling balls, 6-8 lb' WHEN 11 THEN 'House bowling balls, 9-11 lb' WHEN 12 THEN 'House bowling balls, 12-14 lb'
+ WHEN 13 THEN 'House bowling balls, 15-16 lb' WHEN 14 THEN 'Regulation ten-pin set' WHEN 15 THEN 'Replacement head pins' WHEN 16 THEN 'Bowling ball cups'
+ WHEN 17 THEN 'Bowling wrist supports' WHEN 18 THEN 'Bowling finger tape rolls' WHEN 19 THEN 'Bowling rosin bags' WHEN 20 THEN 'Bowling thumb insert assortment'
+ WHEN 21 THEN 'Bowling finger grip assortment' WHEN 22 THEN 'Interchangeable shoe soles' WHEN 23 THEN 'Interchangeable shoe heels' WHEN 24 THEN 'Bowling ball polish'
+ WHEN 25 THEN 'Bowling ball cleaner' WHEN 26 THEN 'Microfiber lane cloths' WHEN 27 THEN 'Lane oil conditioner' WHEN 28 THEN 'Lane cleaner concentrate'
+ WHEN 29 THEN 'Lane machine filters' WHEN 30 THEN 'Lane machine oil pump' WHEN 31 THEN 'Pinsetter drive belts' WHEN 32 THEN 'Pinsetter sweep boards'
+ WHEN 33 THEN 'Bowling lane brushes' WHEN 34 THEN 'Ball polishing pads' ELSE equipment_name END
+WHERE equipment_id BETWEEN 5 AND 34;
+-- Combine generated inventory rows by product; quantities are summed and the
+-- most serious condition is retained.
+CREATE TEMP TABLE equipment_merge ON COMMIT DROP AS
+SELECT min(equipment_id) AS keep_id,
+       regexp_replace(equipment_name, ' \(unit [0-9]+\)$', '') AS product_name,
+       category,sum(quantity)::integer AS total_quantity,
+       CASE WHEN bool_or(condition='Retired') THEN 'Retired'
+            WHEN bool_or(condition='Repair') THEN 'Repair'
+            WHEN bool_or(condition='Fair') THEN 'Fair' ELSE 'Good' END AS merged_condition,
+       array_agg(equipment_id) AS source_ids
+FROM equipment WHERE equipment_id>34
+GROUP BY regexp_replace(equipment_name, ' \(unit [0-9]+\)$', ''),category;
+UPDATE equipment e SET equipment_name=m.product_name,quantity=m.total_quantity,condition=m.merged_condition
+FROM equipment_merge m WHERE e.equipment_id=m.keep_id;
+DELETE FROM equipment e USING equipment_merge m
+WHERE e.equipment_id=ANY(m.source_ids) AND e.equipment_id<>m.keep_id;
+
+-- Keep all membership history, but close repeated or excess active assignments.
+WITH ranked_duplicates AS (
+  SELECT membership_id,joined_on,
+         row_number() OVER(PARTITION BY team_id,bowler_id ORDER BY membership_id) AS n
+  FROM team_memberships WHERE left_on IS NULL
+)
+UPDATE team_memberships tm SET left_on=tm.joined_on
+FROM ranked_duplicates r
+WHERE tm.membership_id=r.membership_id AND r.n>1 AND tm.membership_id>9;
+WITH ranked_rosters AS (
+  SELECT membership_id,joined_on,
+         row_number() OVER(PARTITION BY team_id ORDER BY membership_id) AS n
+  FROM team_memberships WHERE left_on IS NULL
+)
+UPDATE team_memberships tm SET left_on=tm.joined_on
+FROM ranked_rosters r
+WHERE tm.membership_id=r.membership_id AND r.n>5 AND tm.membership_id>9;
+
+-- Preserve every score, but detach rows beyond the fifth from their team.
+WITH ranked_scores AS (
+  SELECT game_id,bowler_id,team_id,
+         row_number() OVER(PARTITION BY game_id,team_id ORDER BY bowler_id) AS n
+  FROM game_scores WHERE team_id IS NOT NULL
+)
+UPDATE game_scores gs SET team_id=NULL
+FROM ranked_scores r
+WHERE gs.game_id=r.game_id AND gs.bowler_id=r.bowler_id AND r.n>5;
+CREATE OR REPLACE FUNCTION verify_reservation_group() RETURNS trigger LANGUAGE plpgsql AS $$
+DECLARE
+  v_group_id integer; v_total integer; v_parent_status text; v_parent_customer integer;
+  v_lane_count integer; v_seat_sum integer; v_first_start timestamp; v_last_start timestamp;
+  v_first_end timestamp; v_last_end timestamp; v_first_status text; v_last_status text;
+  v_first_customer integer; v_last_customer integer;
+BEGIN
+  IF TG_OP='DELETE' THEN v_group_id:=OLD.reservation_group_id; ELSE v_group_id:=NEW.reservation_group_id; END IF;
+  SELECT total_party_size,status,customer_id INTO v_total,v_parent_status,v_parent_customer
+  FROM reservation_groups WHERE reservation_group_id=v_group_id;
+  IF NOT FOUND THEN RETURN NULL; END IF;
+  SELECT count(*),coalesce(sum(party_size),0),min(starts_at),max(starts_at),min(ends_at),max(ends_at),
+         min(status),max(status),min(customer_id),max(customer_id)
+  INTO v_lane_count,v_seat_sum,v_first_start,v_last_start,v_first_end,v_last_end,
+       v_first_status,v_last_status,v_first_customer,v_last_customer
+  FROM reservations WHERE reservation_group_id=v_group_id;
+  IF v_lane_count<>((v_total+5)/6) OR v_seat_sum<>v_total
+     OR v_first_start IS DISTINCT FROM v_last_start OR v_first_end IS DISTINCT FROM v_last_end
+     OR v_first_status IS DISTINCT FROM v_last_status OR v_first_status IS DISTINCT FROM v_parent_status
+     OR v_first_customer IS DISTINCT FROM v_last_customer OR v_first_customer IS DISTINCT FROM v_parent_customer THEN
+    RAISE EXCEPTION 'Reservation group % must allocate all guests across the required lanes with matching details',v_group_id;
+  END IF;
+  RETURN NULL;
+END $$;
+CREATE CONSTRAINT TRIGGER reservation_group_complete_from_parent
+  AFTER INSERT OR UPDATE OR DELETE ON reservation_groups DEFERRABLE INITIALLY DEFERRED
+  FOR EACH ROW EXECUTE FUNCTION verify_reservation_group();
+CREATE CONSTRAINT TRIGGER reservation_group_complete_from_lane
+  AFTER INSERT OR UPDATE OR DELETE ON reservations DEFERRABLE INITIALLY DEFERRED
+  FOR EACH ROW EXECUTE FUNCTION verify_reservation_group();
+
+CREATE OR REPLACE FUNCTION enforce_team_roster_limit() RETURNS trigger LANGUAGE plpgsql AS $$
+DECLARE v_active_count integer;
+BEGIN
+  IF NEW.left_on IS NULL THEN
+    PERFORM 1 FROM teams WHERE team_id=NEW.team_id FOR UPDATE;
+    SELECT count(*) INTO v_active_count FROM team_memberships
+    WHERE team_id=NEW.team_id AND left_on IS NULL AND membership_id<>coalesce(NEW.membership_id,-1);
+    IF v_active_count>=5 THEN RAISE EXCEPTION 'Team % already has five active bowlers',NEW.team_id; END IF;
+  END IF;
+  RETURN NEW;
+END $$;
+CREATE TRIGGER team_roster_max_five BEFORE INSERT OR UPDATE ON team_memberships
+  FOR EACH ROW EXECUTE FUNCTION enforce_team_roster_limit();
+
+CREATE OR REPLACE FUNCTION enforce_team_game_score_limit() RETURNS trigger LANGUAGE plpgsql AS $$
+DECLARE v_score_count integer;
+BEGIN
+  IF NEW.team_id IS NOT NULL THEN
+    PERFORM 1 FROM games WHERE game_id=NEW.game_id FOR UPDATE;
+    SELECT count(*) INTO v_score_count FROM game_scores
+    WHERE game_id=NEW.game_id AND team_id=NEW.team_id AND bowler_id<>NEW.bowler_id;
+    IF v_score_count>=5 THEN RAISE EXCEPTION 'Team % already has five scores for game %',NEW.team_id,NEW.game_id; END IF;
+  END IF;
+  RETURN NEW;
+END $$;
+CREATE TRIGGER team_game_score_max_five BEFORE INSERT OR UPDATE ON game_scores
+  FOR EACH ROW EXECUTE FUNCTION enforce_team_game_score_limit();
+CREATE INDEX idx_scores_team_game ON game_scores(team_id,game_id);
+
+COMMIT;
+
+
+
+
+
